@@ -1,7 +1,7 @@
 from flask import Flask
-app=Flask(_name_)
+app = Flask(__name__)
 @app.route('/')
 def home():
-  return "welcome to cloud computing"
-  if_name_=='_main_':
-  app.run(host='0.0.0.0',port=5000)
+    return "welcome to cloud computing"
+if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=5000)
